@@ -1,0 +1,1 @@
+-- Rex configuration. Migrated from Ghostty; no Ghostty keybinds were present.
